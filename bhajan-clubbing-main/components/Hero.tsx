@@ -212,7 +212,7 @@ export default function Hero() {
 
       {/* CTAs */}
       <div className="animate-in delay-900" style={{ position:"relative", zIndex:2, display:"flex", gap:"1rem", flexWrap:"wrap", justifyContent:"center" }}>
-        <a href="https://in.bookmyshow.com/events/bhakti-rave-bhajan-clubbing/ET00481099" className="btn-primary">Secure Your Spot</a>
+        <a href="https://in.bookmyshow.com/events/bhakti-rave-bhajan-clubbing/ET00481099"  target="_blank"  rel="noopener noreferrer" className="btn-primary">Secure Your Spot</a>
         <a href="#about"   className="btn-outline">Discover More</a>
       </div>
 
