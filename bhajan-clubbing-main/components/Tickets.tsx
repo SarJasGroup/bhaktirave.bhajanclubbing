@@ -1,6 +1,6 @@
 "use client";
 
-const BMS_URL = "https://in.bookmyshow.com/events/bhakti-rave-bhajan-clubbing/ET00481099?webview=true";
+const BMS_URL = "https://in.bookmyshow.com/events/bhakti-rave-bhajan-clubbing/ET00481099";
 
 const tickets = [
   {
@@ -147,6 +147,7 @@ export default function Tickets() {
                   textTransform: "uppercase",
                   whiteSpace: "nowrap",
                   transition: "all 0.25s",
+                  
                 }}>
                   Book Now ↗
                 </div>

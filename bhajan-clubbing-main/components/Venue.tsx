@@ -55,7 +55,7 @@ export default function Venue() {
             ))}
 
             <div style={{ display:"flex", gap:"0.30rem", flexWrap:"nowrap", marginTop:"2.5rem" }}>
-              <a href="https://in.bookmyshow.com/events/bhakti-rave-bhajan-clubbing/ET00481099?webview=true" className="btn-primary" style={{ padding:"1rem 2rem", fontSize:"0.7rem" }}>Reserve Your Spot</a>
+              <a href="https://in.bookmyshow.com/events/bhakti-rave-bhajan-clubbing/ET00481099" className="btn-primary" style={{ padding:"1rem 2rem", fontSize:"0.7rem" }}>Reserve Your Spot</a>
               <a href={GOOGLE_MAPS_URL} target="_blank" rel="noopener noreferrer" className="btn-outline" style={{ padding:"0.40rem 1.40rem", fontSize:"0.7rem" }}>📍 Get Directions</a>
             </div>
           </div>
